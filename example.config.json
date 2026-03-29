@@ -1,0 +1,11 @@
+{
+  "api_keys": [
+    "YourKeyHere"
+  ],
+  "provider": "mlx",
+  "model_id": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16",
+  "generation_workers": 1,
+  "generation_queue_size": 100,
+  "voicedef_url": "https://github.com/mihari-bot/voicedef",
+  "voicedef_local_path": "data/voicedef/local"
+}

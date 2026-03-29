@@ -1,0 +1,12 @@
+[project]
+name = "voice-api"
+version = "0.1.0"
+description = "Mihari-bot voice api impl"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dulwich>=1.1.0",
+    "fastapi[standard]>=0.135.2",
+    "mlx-audio>=0.4.1",
+    "rich>=14.3.3",
+]
